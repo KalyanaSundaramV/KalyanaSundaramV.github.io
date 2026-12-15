@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalyana Sundaram V — Senior Game &amp; Tools Engineer Portfolio</title>
+    <link rel="canonical" href="https://kalyanasundaramv.github.io/" />
+    <meta
+      name="description"
+      content="Official portfolio of Kalyana Sundaram V, Senior Game &amp; Tools Engineer (Unity/C#, Cocos/TypeScript, .NET/WinUI 3, Android). 100K+ Ludo Hero downloads, 39+ Unity Editor tools, and a live 3D Structural Destruction Lab."
+    />
+    <meta property="og:url" content="https://kalyanasundaramv.github.io/" />
+    <meta property="og:title" content="Kalyana Sundaram V — Senior Game &amp; Tools Engineer" />
+    <meta
+      property="og:description"
+      content="Commercial mobile games (100K+ Play downloads), 39+ Unity Editor tools, 427-pack asset pipelines, and a live browser 3D Destruction Lab. Open to Senior/Lead roles &amp; contracts."
+    />
+    <meta property="og:image" content="https://kalyanasundaramv.github.io/media/industrial-demo-poster.webp" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kalyana Sundaram V — Senior Game &amp; Tools Engineer" />
+    <meta
+      name="twitter:description"
+      content="Shipped mobile games, 39+ Unity Editor tools, 427-pack asset pipelines, and a live browser 3D Structural Destruction Lab."
+    />
+    <meta name="twitter:image" content="https://kalyanasundaramv.github.io/media/industrial-demo-poster.webp" />
+    <meta name="theme-color" content="#f6f6f4" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('kalyan-portfolio-theme');
+        const theme =
+          savedTheme === 'light' || savedTheme === 'dark'
+            ? savedTheme
+            : matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        document.documentElement.dataset.theme = theme;
+        document
+          .querySelector('meta[name="theme-color"]')
+          ?.setAttribute('content', theme === 'dark' ? '#000000' : '#f6f6f4');
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
